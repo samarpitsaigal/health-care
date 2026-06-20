@@ -1,0 +1,8 @@
+.nav-menu a {
+  padding-bottom: 5px;
+}
+
+.nav-menu a:hover{
+  color: green;
+  border-bottom: 2px solid #00897B;
+}
