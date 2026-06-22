@@ -4,3 +4,26 @@
     box-sizing: border-box;
 }
 
+.btn{
+    @apply flex items-center gap-5 bg-gray-200 py-5 px-5 rounded-xl hover:shadow-lg hover:translate-y-1
+}
+
+.icons{
+    @apply border rounded-full h-13 w-13 bg-green-800 flex items-center justify-center text-white 
+}
+
+.btn1{
+    @apply flex flex-col items-center gap-1 bg-gray-200 py-8 px-15 rounded-xl hover:shadow-lg hover:translate-y-1
+}
+
+.btn3{
+    @apply flex items-center gap-5  py-5 px-7 rounded-xl hover:shadow-lg hover:translate-y-1
+}
+
+.icon1{
+    @apply  text-green-700
+}
+
+.icon2{
+    @apply border border-none rounded-full h-10 w-10 bg-white flex items-center justify-center text-green-500
+}

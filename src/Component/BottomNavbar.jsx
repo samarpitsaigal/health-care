@@ -45,19 +45,5 @@ const BottomNavbar = () => {
   );
 };
 
-// <div class="search-box">
-//   <input type="text" placeholder="Search Medicines..." />
-// </div>
-
-// <div class="action-buttons">
-//   <a href="https://wa.me/919876543210" class="whatsapp-btn">
-//     WhatsApp
-//   </a>
-//   <a href="tel:+919876543210" class="call-btn">
-//     Call Now
-//   </a>
-// </div>
-
-// <div class="menu-toggle">☰</div>
 
 export default BottomNavbar;
